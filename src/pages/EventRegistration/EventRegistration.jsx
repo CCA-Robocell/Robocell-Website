@@ -440,7 +440,7 @@ export default function EventRegistration() {
 
                   <br />
 
-                  Registration Fee (Team): ₹{event.paymentAmount_team} (per person ₹{event.paymentAmount_team /event.teamSize})
+                  Registration Fee (Team): ₹{event.paymentAmount_team} (₹{event.paymentAmount_team /event.teamSize} per person)
 
                 </div>
 
